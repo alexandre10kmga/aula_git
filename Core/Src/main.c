@@ -22,6 +22,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include <stdio.h>
 
 /* USER CODE END Includes */
 
@@ -43,6 +44,7 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
+volatile uint8_t Systick1ms;
 
 /* USER CODE END PV */
 
@@ -97,6 +99,18 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    if (Systick1ms)
+    {
+      Systick1ms = 0;
+    
+      
+    }    
+
+    HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_SET);
+    HAL_Delay(100);
+    HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_RESET);
+    HAL_Delay(300);
+
   }
   /* USER CODE END 3 */
 }
