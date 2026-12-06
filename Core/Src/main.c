@@ -22,7 +22,9 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include <stdint.h>
 #include <stdio.h>
+
 
 /* USER CODE END Includes */
 
@@ -45,6 +47,8 @@
 
 /* USER CODE BEGIN PV */
 volatile uint8_t Systick1ms;
+volatile uint16_t key_mux_tmr;
+
 
 /* USER CODE END PV */
 
@@ -117,6 +121,15 @@ int main(void)
     HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_RESET);
     HAL_Delay(600);
 
+    // Chaveamento temporizado dos Relé RL1 e RL2
+    if (key_mux_tmr > 500)
+    {
+      HAL_GPIO_WritePin(RL2_MOTOR2_GPIO_Port, RL2_MOTOR2_Pin, GPIO_PIN_RESET);
+      HAL_GPIO_WritePin(RL1_MOTOR1_GPIO_Port, RL1_MOTOR1_Pin, GPIO_PIN_SET);
+    } else if (key_mux_tmr > 0 && key_mux_tmr <= 500) {
+      HAL_GPIO_WritePin(RL1_MOTOR1_GPIO_Port, RL1_MOTOR1_Pin, GPIO_PIN_RESET);
+      HAL_GPIO_WritePin(RL2_MOTOR2_GPIO_Port, RL2_MOTOR2_Pin, GPIO_PIN_SET);
+    }
 
   }
   /* USER CODE END 3 */

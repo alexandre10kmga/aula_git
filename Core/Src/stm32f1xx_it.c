@@ -58,6 +58,7 @@
 
 /* USER CODE BEGIN EV */
 extern volatile uint8_t Systick1ms;
+extern volatile uint16_t key_mux_tmr;
 
 /* USER CODE END EV */
 

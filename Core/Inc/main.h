@@ -59,6 +59,10 @@ void Error_Handler(void);
 /* Private defines -----------------------------------------------------------*/
 #define LED1_RUN_Pin GPIO_PIN_2
 #define LED1_RUN_GPIO_Port GPIOB
+#define RL2_MOTOR2_Pin GPIO_PIN_14
+#define RL2_MOTOR2_GPIO_Port GPIOB
+#define RL1_MOTOR1_Pin GPIO_PIN_15
+#define RL1_MOTOR1_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 
