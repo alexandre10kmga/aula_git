@@ -113,9 +113,9 @@ int main(void)
 
     // Segundo estágio LED RUN
     HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_SET);
-    HAL_Delay(300);
+    HAL_Delay(150);
     HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_RESET);
-    HAL_Delay(900);
+    HAL_Delay(600);
 
 
   }
