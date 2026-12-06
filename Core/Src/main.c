@@ -107,9 +107,16 @@ int main(void)
     }    
 
     HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_SET);
+    // Liga Motor-3 
+    HAL_GPIO_WritePin(RL3_MOTOR3_GPIO_Port, RL3_MOTOR3_Pin, GPIO_PIN_SET);
     HAL_Delay(100);
+    
     HAL_GPIO_WritePin(LED1_RUN_GPIO_Port, LED1_RUN_Pin, GPIO_PIN_RESET);
+    // Desliga Motor-3
+    HAL_GPIO_WritePin(RL3_MOTOR3_GPIO_Port, RL3_MOTOR3_Pin, GPIO_PIN_RESET);
     HAL_Delay(300);
+
+    
 
   }
   /* USER CODE END 3 */
