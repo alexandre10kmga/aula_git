@@ -116,6 +116,7 @@ int main(void)
     HAL_GPIO_WritePin(RL3_MOTOR3_GPIO_Port, RL3_MOTOR3_Pin, GPIO_PIN_RESET);
     HAL_Delay(300);
 
+    // Alteração feita por Dev-1
     
 
   }
