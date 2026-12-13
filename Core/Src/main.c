@@ -118,6 +118,7 @@ int main(void)
 
     // Alteração feita por Dev-1
     
+    // Alteração feature NEW-1
 
   }
   /* USER CODE END 3 */
